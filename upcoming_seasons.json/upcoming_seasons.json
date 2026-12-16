@@ -1,0 +1,3378 @@
+[
+  {
+    "league_id": 12350,
+    "season_id": 129249,
+    "points_system_id": 18344,
+    "season_name": "2026 NTT INDYCAR Series",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "INDYCAR",
+    "points_system_desc": " ",
+    "sessions": [
+      4945560,
+      4945556,
+      4945564,
+      4945565,
+      4945567,
+      4945571,
+      4945573,
+      4945574,
+      4945577,
+      4945578,
+      4945580,
+      4945582,
+      4945587,
+      4945590,
+      4945596,
+      4945600,
+      4945602,
+      4945604,
+      4945606,
+      4945607,
+      4945611
+    ],
+    "last_active": "2026-09-01T21:30:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 99,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-03-31T21:30:00Z",
+        "league_id": 12350,
+        "league_season_id": 129249,
+        "private_session_id": 4945560,
+        "race_laps": 200,
+        "race_length": 110,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "config_name": "Oval",
+          "track_id": 357,
+          "track_name": "Texas Motor Speedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      },
+      {
+        "cars": [
+          {
+            "car_id": 99,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-01T00:25:00Z",
+        "league_id": 12350,
+        "league_season_id": 129249,
+        "private_session_id": 4945556,
+        "race_laps": 80,
+        "race_length": 165,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 240,
+        "track": {
+          "track_id": 179,
+          "track_name": "Long Beach Street Circuit"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "openwheel",
+    "car_ids": [
+      99
+    ],
+    "car_class_id": 117,
+    "car_class_ids": [
+      117
+    ]
+  },
+  {
+    "league_id": 13797,
+    "season_id": 129293,
+    "points_system_id": 18355,
+    "season_name": "Ironman Season 1 2026-2027",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Ironman",
+    "points_system_desc": " ",
+    "sessions": [
+      4948016
+    ],
+    "last_active": "2026-04-12T22:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "dirtoval",
+    "car_ids": [
+      183
+    ],
+    "car_class_id": 4051,
+    "car_class_ids": [
+      4051
+    ]
+  },
+  {
+    "league_id": 12345,
+    "season_id": 129794,
+    "points_system_id": 7,
+    "season_name": "Miata",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Two Race Weekend",
+    "points_system_desc": "1st through 10th score points in both the Sprint and Feature. Pole Position awards 4 points. Fastest Lap in each race awards 2 points.",
+    "sessions": [
+      4976384
+    ],
+    "last_active": "2026-04-12T18:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      67
+    ],
+    "car_class_id": 74,
+    "car_class_ids": [
+      74
+    ]
+  },
+  {
+    "league_id": 12458,
+    "season_id": 129708,
+    "points_system_id": 18016,
+    "season_name": "Season 2 (Xfinity)",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "RRS Points Format",
+    "points_system_desc": " ",
+    "sessions": [
+      5036457,
+      5036462,
+      5036496,
+      5036499,
+      5038016,
+      5038022,
+      5038027,
+      5068774,
+      5068797,
+      5068803,
+      5068818,
+      5068824,
+      5068836,
+      5068846,
+      5068856,
+      5068867,
+      5068872,
+      5068878,
+      5068887,
+      5068894,
+      5068913,
+      5068927,
+      5068941
+    ],
+    "last_active": "2026-09-13T00:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      114,
+      115,
+      116
+    ],
+    "car_class_id": 1455,
+    "car_class_ids": [
+      1455
+    ]
+  },
+  {
+    "league_id": 9036,
+    "season_id": 130140,
+    "points_system_id": 18681,
+    "season_name": "04. Friday Night Lites (April 2026 Season)",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": 2,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASA Lites Points System",
+    "points_system_desc": " ",
+    "sessions": [
+      4995207,
+      4995209,
+      4995211,
+      4995219
+    ],
+    "last_active": "2026-04-25T00:45:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 138,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 8,
+          "consolation_first_session_laps": 5,
+          "consolation_first_session_length_minutes": 15,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 1,
+          "consolation_run_always": true,
+          "consolation_scores_champ_points": true,
+          "created": "2026-02-06T20:38:18Z",
+          "cust_id": 170325,
+          "description": "Max of 32 Cars. \n8 Per Heat -> 2 Advance\n8 Per LCQ -> ??? Advance (2 if Maxed Field) \n14 Car Feature",
+          "heat_caution_type": 0,
+          "heat_info_id": 214350,
+          "heat_info_name": "Friday Night Lites",
+          "heat_laps": 5,
+          "heat_length_minutes": 15,
+          "heat_max_field_size": 8,
+          "heat_num_from_each_to_main": 2,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 187,
+          "hidden": false,
+          "main_laps": 10,
+          "main_length_minutes": 20,
+          "main_max_field_size": 14,
+          "main_num_position_to_invert": 0,
+          "max_entrants": 32,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 5,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 30,
+          "qual_caution_type": 0,
+          "qual_laps": 3,
+          "qual_length_minutes": 8,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 1,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-04T00:45:00Z",
+        "league_id": 9036,
+        "league_season_id": 130140,
+        "private_session_id": 4995207,
+        "race_laps": 0,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 240,
+        "track": {
+          "config_name": "Rallycross",
+          "track_id": 386,
+          "track_name": "Circuit de Barcelona Catalunya"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "rallycross",
+    "car_ids": [
+      138
+    ],
+    "car_class_id": 3001,
+    "car_class_ids": [
+      3001
+    ]
+  },
+  {
+    "league_id": 13908,
+    "season_id": 129972,
+    "points_system_id": 18624,
+    "season_name": "EA Hygge Endurance | Season 1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "EA Point system",
+    "points_system_desc": " ",
+    "sessions": [
+      4987668,
+      4987689,
+      4987708,
+      4987730,
+      4987739,
+      4987749
+    ],
+    "last_active": "2026-06-10T16:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 176,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 173,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 188,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 156,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 185,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 169,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 184,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 194,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 133,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 132,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 206,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-03T16:00:00Z",
+        "league_id": 13908,
+        "league_season_id": 129972,
+        "private_session_id": 4987668,
+        "race_laps": 0,
+        "race_length": 145,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "config_name": "Endurance",
+          "track_id": 525,
+          "track_name": "Circuit de Spa-Francorchamps"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      188,
+      184,
+      185,
+      156
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 10780,
+    "season_id": 130067,
+    "points_system_id": 1,
+    "season_name": "Alabama 500 (April 5th, 2026)",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      4992958,
+      4992962,
+      4992963,
+      4992966
+    ],
+    "last_active": "2026-04-05T20:50:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 202,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 201,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-05T13:50:00Z",
+        "league_id": 10780,
+        "league_season_id": 130067,
+        "private_session_id": 4992958,
+        "race_laps": 47,
+        "race_length": 110,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "track_id": 116,
+          "track_name": "Talladega Superspeedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      201,
+      202
+    ],
+    "car_class_id": 4087,
+    "car_class_ids": [
+      4087
+    ]
+  },
+  {
+    "league_id": 13007,
+    "season_id": 130119,
+    "points_system_id": 16,
+    "season_name": "Asphalt- NASCAR Trucks Playoffs",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      4994000,
+      4994009,
+      4994022,
+      4994028
+    ],
+    "last_active": "2026-04-29T00:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      123,
+      155,
+      111
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 6359,
+    "season_id": 130127,
+    "points_system_id": 1,
+    "season_name": "NASCAR Tour Season 2/16",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5038197,
+      5038199,
+      5038202,
+      5038203,
+      5038206,
+      5038211,
+      5038214,
+      5038217,
+      5038219,
+      5038221
+    ],
+    "last_active": "2026-06-07T16:59:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      114,
+      115,
+      116
+    ],
+    "car_class_id": 1455,
+    "car_class_ids": [
+      1455
+    ]
+  },
+  {
+    "league_id": 13979,
+    "season_id": 130415,
+    "points_system_id": 18752,
+    "season_name": "CUP SERIES - SEASON 1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "AERA's - THE CHASE",
+    "points_system_desc": "Based off of the CHASE format from the 2026 Cup Series Season.\n10 Drivers go head-to-head, for the final 4 races.\nCrowning the driver with the most points at the end of the final race as the AERA CHAMPION!",
+    "sessions": [
+      5061907,
+      5061922,
+      5061943,
+      5061964,
+      5061987
+    ],
+    "last_active": "2026-05-10T23:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      139,
+      140,
+      141
+    ],
+    "car_class_id": 2978,
+    "car_class_ids": [
+      2978
+    ]
+  },
+  {
+    "league_id": 10804,
+    "season_id": 130610,
+    "points_system_id": 16960,
+    "season_name": "SCHERER eSPORT GT4 SERIES - Season VI",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "SCHERER eSPORT GT4 Series",
+    "points_system_desc": " ",
+    "sessions": [
+      5021045,
+      5021050,
+      5021055,
+      5021058,
+      5021061,
+      5021066,
+      5021071,
+      5021068,
+      5021078,
+      5021075,
+      5021091,
+      5021089,
+      5021094,
+      5021096,
+      5021105,
+      5021103
+    ],
+    "last_active": "2026-07-27T17:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      135,
+      204,
+      119,
+      150,
+      157,
+      189
+    ],
+    "car_class_id": 2268,
+    "car_class_ids": [
+      2268
+    ]
+  },
+  {
+    "league_id": 11829,
+    "season_id": 130638,
+    "points_system_id": 11,
+    "season_name": "IRPAS SEASON 9 Main Event Race",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "IMSA",
+    "points_system_desc": "1st through 30th earn points.\\n\\nQualifying is scored at 1/10 the points value of the Race.",
+    "sessions": [
+      5061213,
+      5061231,
+      5061244,
+      5061255,
+      5063907,
+      5063915,
+      5063918
+    ],
+    "last_active": "2026-05-30T20:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 176,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 173,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 188,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 156,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 185,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 169,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 184,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 194,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 133,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 132,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 206,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 10,
+          "consolation_first_session_laps": 0,
+          "consolation_first_session_length_minutes": 0,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 0,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": false,
+          "created": "2025-12-18T23:19:32Z",
+          "cust_id": 459754,
+          "description": "Bathurst Pre qualification prior, then the top 10 shoot out for grid and manually setting the grid for the main feature 50 min race",
+          "heat_caution_type": 0,
+          "heat_info_id": 209352,
+          "heat_info_name": "Bathurst Pre Qualiying prior, top 10 shootout, solo qualifying prior to the main 50 min race",
+          "heat_laps": 10,
+          "heat_length_minutes": 20,
+          "heat_max_field_size": 37,
+          "heat_num_from_each_to_main": 0,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 142,
+          "hidden": false,
+          "main_laps": 25,
+          "main_length_minutes": 50,
+          "main_max_field_size": 40,
+          "main_num_position_to_invert": 0,
+          "max_entrants": 40,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 5,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 30,
+          "qual_caution_type": 0,
+          "qual_laps": 1,
+          "qual_length_minutes": 30,
+          "qual_num_to_main": 10,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 2,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-04T20:00:00Z",
+        "league_id": 11829,
+        "league_season_id": 130638,
+        "private_session_id": 5061213,
+        "race_laps": 0,
+        "race_length": 0,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "track_id": 219,
+          "track_name": "Mount Panorama Circuit"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      188,
+      184,
+      185,
+      156
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 11710,
+    "season_id": 130552,
+    "points_system_id": 1,
+    "season_name": "2026 RPES Pavement Elite Series",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5036869,
+      5036871,
+      5036876,
+      5036878,
+      5018153,
+      5036881,
+      5036885,
+      5036887
+    ],
+    "last_active": "2026-05-21T00:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      114,
+      115,
+      116
+    ],
+    "car_class_id": 1455,
+    "car_class_ids": [
+      1455
+    ]
+  },
+  {
+    "league_id": 10150,
+    "season_id": 130896,
+    "points_system_id": 1,
+    "season_name": "2026 RPES Right Rear Racing Demolition Tour",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5036826,
+      5036832,
+      5036835,
+      5036842,
+      5036844,
+      5036848
+    ],
+    "last_active": "2026-05-18T00:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      131,
+      36,
+      107,
+      155,
+      187,
+      111,
+      83,
+      186,
+      123
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 12860,
+    "season_id": 131035,
+    "points_system_id": 3,
+    "season_name": "Superspeedway Season 2",
+    "active": true,
+    "hidden": false,
+    "num_drops": 2,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Oval",
+    "points_system_desc": "43 points for 1st.  Each subsequent position gets one less point, all the way own to 43rd with 1 point.  44th and onward get 0 points.",
+    "sessions": [
+      5044945,
+      5044951
+    ],
+    "last_active": "2026-04-07T23:30:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 202,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 201,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-03-31T23:30:00Z",
+        "league_id": 12860,
+        "league_season_id": 131035,
+        "private_session_id": 5044945,
+        "race_laps": 27,
+        "race_length": 35,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 60,
+        "track": {
+          "track_id": 116,
+          "track_name": "Talladega Superspeedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      201,
+      202,
+      22
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 6359,
+    "season_id": 131040,
+    "points_system_id": 1,
+    "season_name": "Petit Elite - Season 1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5045017
+    ],
+    "last_active": "2026-04-09T17:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      156,
+      184,
+      185,
+      188
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 7888,
+    "season_id": 131012,
+    "points_system_id": 1,
+    "season_name": "Road to Indy - Indy NXT - 2026 Spring",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5044036,
+      5044083,
+      5044096,
+      5044051,
+      5044100,
+      5044057,
+      5044108,
+      5044065,
+      5044113,
+      5044069,
+      5044117
+    ],
+    "last_active": "2026-06-24T23:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "openwheel",
+    "car_ids": [
+      205
+    ],
+    "car_class_id": 4089,
+    "car_class_ids": [
+      4089
+    ]
+  },
+  {
+    "league_id": 11116,
+    "season_id": 131186,
+    "points_system_id": 16,
+    "season_name": "Trucks S1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5051293,
+      5051295,
+      5051296,
+      5051298,
+      5051299,
+      5051301,
+      5051302,
+      5051303,
+      5051307,
+      5051308,
+      5051309,
+      5051310,
+      5051312,
+      5051315
+    ],
+    "last_active": "2026-07-04T02:15:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 211,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 111,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 123,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 155,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-04T02:15:00Z",
+        "league_id": 11116,
+        "league_season_id": 131186,
+        "private_session_id": 5051293,
+        "race_laps": 15,
+        "race_length": 55,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "config_name": "Oval - Left turning",
+          "track_id": 245,
+          "track_name": "Autodromo Nazionale Monza"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      123,
+      211,
+      155,
+      111
+    ],
+    "car_class_id": 71,
+    "car_class_ids": [
+      71
+    ]
+  },
+  {
+    "league_id": 9892,
+    "season_id": 131184,
+    "points_system_id": 16,
+    "season_name": "Tribute Race",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5051213
+    ],
+    "last_active": "2026-04-01T00:30:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 202,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 201,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-01T00:30:00Z",
+        "league_id": 9892,
+        "league_season_id": 131184,
+        "private_session_id": 5051213,
+        "race_laps": 99,
+        "race_length": 115,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "config_name": "Oval",
+          "track_id": 556,
+          "track_name": "Charlotte Motor Speedway "
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      201,
+      202
+    ],
+    "car_class_id": 4087,
+    "car_class_ids": [
+      4087
+    ]
+  },
+  {
+    "league_id": 10098,
+    "season_id": 131054,
+    "points_system_id": 1,
+    "season_name": "2026",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5046423,
+      5046424,
+      5046425,
+      5046428
+    ],
+    "last_active": "2026-05-18T16:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      153,
+      210,
+      147,
+      146
+    ],
+    "car_class_id": 3189,
+    "car_class_ids": [
+      58949
+    ]
+  },
+  {
+    "league_id": 13920,
+    "season_id": 131400,
+    "points_system_id": 11,
+    "season_name": "IMSA Invitational // 2026 Season 2",
+    "active": true,
+    "hidden": false,
+    "num_drops": 2,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "IMSA",
+    "points_system_desc": "1st through 30th earn points.\\n\\nQualifying is scored at 1/10 the points value of the Race.",
+    "sessions": [
+      5063292,
+      5063299,
+      5063306,
+      5063312,
+      5063314,
+      5063317,
+      5063320,
+      5063344,
+      5063335,
+      5063338
+    ],
+    "last_active": "2026-06-04T00:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 173,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 206,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 174,
+            "car_class_id": 4029
+          },
+          {
+            "car_id": 194,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 168,
+            "car_class_id": 4029
+          },
+          {
+            "car_id": 169,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 188,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 156,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 128,
+            "car_class_id": 2523
+          },
+          {
+            "car_id": 170,
+            "car_class_id": 4029
+          },
+          {
+            "car_id": 132,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 196,
+            "car_class_id": 4029
+          },
+          {
+            "car_id": 133,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 184,
+            "car_class_id": 4011
+          },
+          {
+            "car_id": 159,
+            "car_class_id": 4029
+          },
+          {
+            "car_id": 185,
+            "car_class_id": 4011
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-02T00:00:00Z",
+        "league_id": 13920,
+        "league_season_id": 131400,
+        "private_session_id": 5063292,
+        "race_laps": 0,
+        "race_length": 60,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "config_name": "Grand Prix",
+          "track_id": 390,
+          "track_name": "Hockenheimring Baden-W\u00fcrttemberg"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      128,
+      194,
+      132,
+      196,
+      133,
+      168,
+      169,
+      170,
+      173,
+      174,
+      206,
+      156,
+      184,
+      185,
+      188,
+      159
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      4011,
+      4029,
+      2523
+    ]
+  },
+  {
+    "league_id": 14139,
+    "season_id": 131369,
+    "points_system_id": 19001,
+    "season_name": "HRL Cup Series Season 2",
+    "active": true,
+    "hidden": false,
+    "num_drops": 4,
+    "no_drops_on_or_after_race_num": 16,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "HRL Points",
+    "points_system_desc": " ",
+    "sessions": [
+      5062692
+    ],
+    "last_active": "2026-04-04T19:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 116,
+            "car_class_id": 1455
+          },
+          {
+            "car_id": 114,
+            "car_class_id": 1455
+          },
+          {
+            "car_id": 115,
+            "car_class_id": 1455
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-04T19:00:00Z",
+        "league_id": 14139,
+        "league_season_id": 131369,
+        "private_session_id": 5062692,
+        "race_laps": 100,
+        "race_length": 145,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "config_name": "Oval",
+          "track_id": 191,
+          "track_name": "Daytona International Speedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      114,
+      115,
+      116
+    ],
+    "car_class_id": 1455,
+    "car_class_ids": [
+      1455
+    ]
+  },
+  {
+    "league_id": 9172,
+    "season_id": 131359,
+    "points_system_id": 14309,
+    "season_name": "DHRL GTD Season 9",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "DHRL Sprint Format",
+    "points_system_desc": "1st through 30th earn points.\\n\\nQualifying is scored at 1/10 the points value of the Race.",
+    "sessions": [
+      5091007,
+      5091012,
+      5091014,
+      5091018,
+      5091025,
+      5091031,
+      5091048,
+      5091036,
+      5091039
+    ],
+    "last_active": "2026-06-14T23:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      156,
+      184,
+      185,
+      188
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 9172,
+    "season_id": 131361,
+    "points_system_id": 19000,
+    "season_name": "Mixed-Up Cup Season 9",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "DHRL Mixed-Up Cup",
+    "points_system_desc": "1st through 39th earn points\nQualifying is scored at 1/10 the points value of the Race",
+    "sessions": [
+      5091081,
+      5091111,
+      5091087,
+      5091114,
+      5091091,
+      5091116,
+      5091098,
+      5091120,
+      5091105
+    ],
+    "last_active": "2026-06-03T00:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      160,
+      67
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 13673,
+    "season_id": 131455,
+    "points_system_id": 16,
+    "season_name": "Draft Bastards - Season 2",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5066325,
+      5066340,
+      5066352,
+      5066361,
+      5066380,
+      5066386,
+      5066400,
+      5066412,
+      5066420,
+      5066430,
+      5066437,
+      5066454
+    ],
+    "last_active": "2026-06-25T00:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      67,
+      99,
+      139,
+      155,
+      141,
+      140,
+      111,
+      114,
+      115,
+      116,
+      123
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 14170,
+    "season_id": 131516,
+    "points_system_id": 4,
+    "season_name": "RaceStack TCR Season 1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Grand Prix",
+    "points_system_desc": "Positions 1 through 10 awarded 25, 18, 15, 12, 10, 8, 6, 4, 2, and 1 points.  Remaining positions awarded 0 points.",
+    "sessions": [
+      5070518
+    ],
+    "last_active": "2026-04-03T16:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 153,
+            "car_class_id": 3242
+          },
+          {
+            "car_id": 210,
+            "car_class_id": 4096
+          },
+          {
+            "car_id": 146,
+            "car_class_id": 3186
+          },
+          {
+            "car_id": 147,
+            "car_class_id": 3187
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-03T16:00:00Z",
+        "league_id": 14170,
+        "league_season_id": 131516,
+        "private_session_id": 5070518,
+        "race_laps": 0,
+        "race_length": 40,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 60,
+        "track": {
+          "config_name": "Classic Pits",
+          "track_id": 524,
+          "track_name": "Circuit de Spa-Francorchamps"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      153,
+      210,
+      147,
+      146
+    ],
+    "car_class_id": 3189,
+    "car_class_ids": [
+      4096,
+      3242,
+      3187,
+      3186
+    ]
+  },
+  {
+    "league_id": 10433,
+    "season_id": 131372,
+    "points_system_id": 1,
+    "season_name": "RAC",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5062917,
+      5062919,
+      5062921,
+      5062923,
+      5062928
+    ],
+    "last_active": "2026-06-10T18:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "prototype",
+    "car_ids": [
+      13
+    ],
+    "car_class_id": 15,
+    "car_class_ids": [
+      15
+    ]
+  },
+  {
+    "league_id": 11800,
+    "season_id": 131734,
+    "points_system_id": 19103,
+    "season_name": "La Broca X RSR British Touring Car Championship",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "BTCC",
+    "points_system_desc": "Points System mirrors the real life British Touring Car Championship",
+    "sessions": [
+      5079936,
+      5086992,
+      5079940,
+      5079946,
+      5087005,
+      5079947
+    ],
+    "last_active": "2026-05-31T18:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      153,
+      210,
+      147,
+      146
+    ],
+    "car_class_id": 3189,
+    "car_class_ids": [
+      3189
+    ]
+  },
+  {
+    "league_id": 12976,
+    "season_id": 131778,
+    "points_system_id": 19108,
+    "season_name": "Dubby NASCAR Cup Series",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR 2004 - 2006 + Bonus System",
+    "points_system_desc": " ",
+    "sessions": [
+      5081952,
+      5081961,
+      5081968,
+      5082400,
+      5082411,
+      5082419,
+      5082460,
+      5082510,
+      5082525,
+      5082541,
+      5082561,
+      5082586
+    ],
+    "last_active": "2026-06-27T00:30:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 141,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 140,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 139,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-04T00:30:00Z",
+        "league_id": 12976,
+        "league_season_id": 131778,
+        "private_session_id": 5081952,
+        "race_laps": 100,
+        "race_length": 140,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "config_name": "Oval",
+          "track_id": 191,
+          "track_name": "Daytona International Speedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      139,
+      140,
+      141
+    ],
+    "car_class_id": 2978,
+    "car_class_ids": [
+      2978
+    ]
+  },
+  {
+    "league_id": 12136,
+    "season_id": 131697,
+    "points_system_id": 16416,
+    "season_name": "Thunder Trucks S11",
+    "active": true,
+    "hidden": false,
+    "num_drops": 2,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR - OGRL",
+    "points_system_desc": "1st through 40th earn points. 1 Bonus Point FL, ML, LL",
+    "sessions": [
+      5078434,
+      5078440,
+      5078442,
+      5078445,
+      5078448,
+      5078450,
+      5078454,
+      5078459,
+      5078465,
+      5078468
+    ],
+    "last_active": "2026-06-12T01:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      123,
+      211,
+      155,
+      111
+    ],
+    "car_class_id": 71,
+    "car_class_ids": [
+      71
+    ]
+  },
+  {
+    "league_id": 14202,
+    "season_id": 131740,
+    "points_system_id": 16,
+    "season_name": "Season 1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5082846
+    ],
+    "last_active": "2026-04-06T01:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      201,
+      202,
+      139,
+      140,
+      141
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      2976,
+      2977,
+      4087,
+      2975
+    ]
+  },
+  {
+    "league_id": 8525,
+    "season_id": 131786,
+    "points_system_id": 18118,
+    "season_name": "Trrriple Caution Multi-Season Championship (S03)",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "PN 1x Heat(41pts) 1x Feature(45pts) Points System",
+    "points_system_desc": " ",
+    "sessions": [
+      5082506,
+      5082522,
+      5082527,
+      5082531
+    ],
+    "last_active": "2026-04-24T19:28:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 208,
+            "car_class_id": 4093
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 0,
+          "consolation_first_session_laps": 0,
+          "consolation_first_session_length_minutes": 0,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 0,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": false,
+          "created": "2026-01-16T21:59:15Z",
+          "cust_id": 117266,
+          "heat_caution_type": 0,
+          "heat_info_id": 212074,
+          "heat_info_name": "PN: 30min Prac +10min Q +15min Heat1 +20min Full Reverse Feature",
+          "heat_laps": 30,
+          "heat_length_minutes": 15,
+          "heat_max_field_size": 62,
+          "heat_num_from_each_to_main": 0,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 83,
+          "hidden": false,
+          "main_laps": 30,
+          "main_length_minutes": 20,
+          "main_max_field_size": 62,
+          "main_num_position_to_invert": 255,
+          "max_entrants": 62,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 2,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 29,
+          "qual_caution_type": 0,
+          "qual_laps": 30,
+          "qual_length_minutes": 10,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": true,
+          "qual_scoring": 0,
+          "qual_style": 1,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-03T19:28:00Z",
+        "league_id": 8525,
+        "league_season_id": 131786,
+        "private_session_id": 5082506,
+        "race_laps": 0,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "config_name": "Classic",
+          "track_id": 352,
+          "track_name": "Lime Rock Park"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      208
+    ],
+    "car_class_id": 4093,
+    "car_class_ids": [
+      4093
+    ]
+  },
+  {
+    "league_id": 14209,
+    "season_id": 131827,
+    "points_system_id": 19125,
+    "season_name": "Season #1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Season Points System",
+    "points_system_desc": ":\n",
+    "sessions": [
+      5085456
+    ],
+    "last_active": "2026-04-05T01:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 79,
+            "car_class_id": 86
+          },
+          {
+            "car_id": 95,
+            "car_class_id": 103
+          },
+          {
+            "car_id": 78,
+            "car_class_id": 85
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 15,
+          "consolation_first_session_laps": 12,
+          "consolation_first_session_length_minutes": 14,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 1,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": true,
+          "created": "2018-03-15T18:35:37Z",
+          "cust_id": 0,
+          "description": "30 Entries \u0096 15 Minute Practice \r\n3, 8-lap heats \u0096 Top 5 transfer directly to the Feature \r\n1 Consolation Race \u0096 10 Laps - Top 5 Transfer to the Feature \r\nFeature Event \u0096 20 Drivers - 30 Laps",
+          "heat_caution_type": 0,
+          "heat_info_id": 1027,
+          "heat_info_name": "Local Dirt Track - Hosted - 30 max drivers - 15 consi - 20 final",
+          "heat_laps": 8,
+          "heat_length_minutes": 10,
+          "heat_max_field_size": 10,
+          "heat_num_from_each_to_main": 5,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 112,
+          "hidden": false,
+          "main_laps": 30,
+          "main_length_minutes": 35,
+          "main_max_field_size": 20,
+          "main_num_position_to_invert": 0,
+          "max_entrants": 30,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 0,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 15,
+          "qual_caution_type": 0,
+          "qual_laps": 3,
+          "qual_length_minutes": 5,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 1,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-05T01:00:00Z",
+        "league_id": 14209,
+        "league_season_id": 131827,
+        "private_session_id": 5085456,
+        "race_laps": 3,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "track_id": 273,
+          "track_name": "Eldora Speedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "dirtoval",
+    "car_ids": [
+      78,
+      95,
+      79
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      85,
+      86,
+      103
+    ]
+  },
+  {
+    "league_id": 12341,
+    "season_id": 131759,
+    "points_system_id": 19094,
+    "season_name": "2026 GR86 Cup",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "C&C GR86 Cup Points",
+    "points_system_desc": " ",
+    "sessions": [
+      5081768,
+      5081772,
+      5081900,
+      5081934,
+      5081940,
+      5081947,
+      5081949,
+      5081955,
+      5081959,
+      5081964
+    ],
+    "last_active": "2026-10-10T23:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 160,
+            "car_class_id": 85193
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 0,
+          "consolation_first_session_laps": 0,
+          "consolation_first_session_length_minutes": 0,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 0,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": false,
+          "created": "2026-03-20T15:13:32Z",
+          "cust_id": 1038602,
+          "description": "60 Min Practice\n15 Min Open Quali\n20 Min Heat\n10 Min Warmup\n60 Min Race",
+          "heat_caution_type": 0,
+          "heat_info_id": 218444,
+          "heat_info_name": "C&C 2026 GR Cup Format",
+          "heat_laps": 250,
+          "heat_length_minutes": 20,
+          "heat_max_field_size": 62,
+          "heat_num_from_each_to_main": 0,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 172,
+          "hidden": false,
+          "main_laps": 250,
+          "main_length_minutes": 60,
+          "main_max_field_size": 62,
+          "main_num_position_to_invert": 0,
+          "max_entrants": 62,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 10,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 60,
+          "qual_caution_type": 0,
+          "qual_laps": 5,
+          "qual_length_minutes": 15,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 2,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-04T23:00:00Z",
+        "league_id": 12341,
+        "league_season_id": 131759,
+        "private_session_id": 5081768,
+        "race_laps": 0,
+        "race_length": 80,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 240,
+        "track": {
+          "config_name": "Boot",
+          "track_id": 434,
+          "track_name": "Watkins Glen International"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      160
+    ],
+    "car_class_id": 4012,
+    "car_class_ids": [
+      85193
+    ]
+  },
+  {
+    "league_id": 3500,
+    "season_id": 131824,
+    "points_system_id": 1,
+    "season_name": "O'Reilly Series Season 8",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5085047,
+      5085053,
+      5085056,
+      5085064,
+      5085074,
+      5085078,
+      5085079,
+      5085086,
+      5085088,
+      5085097
+    ],
+    "last_active": "2026-06-17T00:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      114,
+      115,
+      116
+    ],
+    "car_class_id": 1455,
+    "car_class_ids": [
+      1455
+    ]
+  },
+  {
+    "league_id": 12950,
+    "season_id": 131794,
+    "points_system_id": 19119,
+    "season_name": "FRC Advance of WCH Truck Series Season 3",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "FRC Advance of WCH Truck Series Season 3",
+    "points_system_desc": " ",
+    "sessions": [
+      5083464,
+      5083471,
+      5083474,
+      5083478,
+      5083480,
+      5083482,
+      5083483,
+      5083487,
+      5083488,
+      5083490,
+      5083492,
+      5083503,
+      5083504,
+      5083507,
+      5083508,
+      5083512
+    ],
+    "last_active": "2026-08-20T00:59:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      123,
+      211,
+      155,
+      111
+    ],
+    "car_class_id": 71,
+    "car_class_ids": [
+      71
+    ]
+  },
+  {
+    "league_id": 10467,
+    "season_id": 131916,
+    "points_system_id": 16,
+    "season_name": "F4 Season 4",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5090937
+    ],
+    "last_active": "2026-04-01T17:30:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 148,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-01T17:30:00Z",
+        "league_id": 10467,
+        "league_season_id": 131916,
+        "private_session_id": 5090937,
+        "race_laps": 0,
+        "race_length": 35,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "config_name": "Grand Prix",
+          "track_id": 403,
+          "track_name": "Red Bull Ring"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "openwheel",
+    "car_ids": [
+      148
+    ],
+    "car_class_id": 3188,
+    "car_class_ids": [
+      3188
+    ]
+  },
+  {
+    "league_id": 14198,
+    "season_id": 131713,
+    "points_system_id": 19100,
+    "season_name": "GT3 CHALLENGE 2026/1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": 6,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Pontua\u00e7\u00e3o de 1 a 30",
+    "points_system_desc": "Pontua\u00e7\u00e3o de 1 a 30",
+    "sessions": [
+      5079636
+    ],
+    "last_active": "2026-04-01T23:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 176,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 173,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 206,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 132,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 194,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 184,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 133,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 188,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 156,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 185,
+            "car_class_id": 4091
+          },
+          {
+            "car_id": 169,
+            "car_class_id": 4091
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-01T23:00:00Z",
+        "league_id": 14198,
+        "league_season_id": 131713,
+        "private_session_id": 5079636,
+        "race_laps": 0,
+        "race_length": 60,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 180,
+        "track": {
+          "config_name": "Grand Prix",
+          "track_id": 212,
+          "track_name": "Aut\u00f3dromo Jos\u00e9 Carlos Pace"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      156,
+      184,
+      185,
+      188
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 11587,
+    "season_id": 131776,
+    "points_system_id": 19113,
+    "season_name": "2026 Cup",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "NASCAR - Copy",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5081829,
+      5081861,
+      5081903,
+      5081914,
+      5081930,
+      5081965,
+      5082016,
+      5082029,
+      5082037,
+      5082115,
+      5082120,
+      5082137,
+      5082140,
+      5082147,
+      5082158,
+      5082162,
+      5082163,
+      5082171,
+      5082178,
+      5082182,
+      5082184,
+      5082192,
+      5082196,
+      5082200,
+      5082204,
+      5082210,
+      5082213,
+      5082217,
+      5082223,
+      5082226
+    ],
+    "last_active": "2026-11-12T00:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      139,
+      140,
+      141
+    ],
+    "car_class_id": 2978,
+    "car_class_ids": [
+      2978
+    ]
+  },
+  {
+    "league_id": 11833,
+    "season_id": 131939,
+    "points_system_id": 1,
+    "season_name": "FDL Season 6 - SFL - 2026 S2",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5091959,
+      5091976,
+      5091987,
+      5091998,
+      5093114,
+      5093119,
+      5093171,
+      5093225,
+      5093246,
+      5093257,
+      5093297
+    ],
+    "last_active": "2026-06-02T09:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "openwheel",
+    "car_ids": [
+      178
+    ],
+    "car_class_id": 4049,
+    "car_class_ids": [
+      4049
+    ]
+  },
+  {
+    "league_id": 14199,
+    "season_id": 131718,
+    "points_system_id": 19102,
+    "season_name": "GT3 ELITE 2026/1",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": 6,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "SISTEMA DE 1 A 30",
+    "points_system_desc": "SISTEMA DE 1 A 30",
+    "sessions": [
+      5079657
+    ],
+    "last_active": "2026-04-08T23:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      188,
+      184,
+      185,
+      156
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 8725,
+    "season_id": 131826,
+    "points_system_id": 1,
+    "season_name": "Iron-Man 2026",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5085258,
+      5085268,
+      5085265,
+      5085270,
+      5085273,
+      5085275,
+      5085281,
+      5085285,
+      5085288,
+      5085294,
+      5085299,
+      5085303,
+      5085306,
+      5085307,
+      5085309,
+      5085316
+    ],
+    "last_active": "2026-07-31T00:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      160,
+      3,
+      36,
+      5,
+      67,
+      91,
+      44,
+      13,
+      142,
+      79,
+      207,
+      113,
+      180,
+      20,
+      23,
+      57,
+      186,
+      187
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 8725,
+    "season_id": 131829,
+    "points_system_id": 1,
+    "season_name": "Pro Late Models 2026",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5085431,
+      5085433,
+      5085435,
+      5085436,
+      5085437,
+      5085438,
+      5085440,
+      5085442,
+      5085471,
+      5085472,
+      5085473
+    ],
+    "last_active": "2026-06-26T02:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "dirtoval",
+    "car_ids": [
+      83
+    ],
+    "car_class_id": 90,
+    "car_class_ids": [
+      90
+    ]
+  },
+  {
+    "league_id": 6437,
+    "season_id": 131965,
+    "points_system_id": 1,
+    "season_name": "Season 12",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5092682,
+      5092684,
+      5092705,
+      5092745,
+      5092731,
+      5092686,
+      5092736,
+      5092689,
+      5092737,
+      5092746,
+      5092740,
+      5092691,
+      5092741,
+      5092747,
+      5092742,
+      5092692,
+      5092701,
+      5092694
+    ],
+    "last_active": "2026-06-02T17:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      156,
+      184,
+      185,
+      188
+    ],
+    "car_class_id": 4091,
+    "car_class_ids": [
+      4091
+    ]
+  },
+  {
+    "league_id": 10308,
+    "season_id": 131812,
+    "points_system_id": 1,
+    "season_name": "Season 6",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "None",
+    "points_system_desc": "No points will be awarded.  The league administrator will assign points at a later date.",
+    "sessions": [
+      5083985
+    ],
+    "last_active": "2026-04-01T00:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 198,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 200,
+            "car_class_id": 0
+          },
+          {
+            "car_id": 199,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 1,
+          "consolation_first_session_laps": 0,
+          "consolation_first_session_length_minutes": 0,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 0,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": false,
+          "created": "2026-03-21T16:55:35Z",
+          "cust_id": 666037,
+          "heat_caution_type": 3,
+          "heat_info_id": 218571,
+          "heat_info_name": "Sundance Duels",
+          "heat_laps": 25,
+          "heat_length_minutes": 45,
+          "heat_max_field_size": 20,
+          "heat_num_from_each_to_main": 20,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": false,
+          "heat_session_minutes_estimate": 239,
+          "hidden": false,
+          "main_laps": 30,
+          "main_length_minutes": 75,
+          "main_max_field_size": 40,
+          "main_num_position_to_invert": 0,
+          "max_entrants": 40,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 0,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 60,
+          "qual_caution_type": 0,
+          "qual_laps": 2,
+          "qual_length_minutes": 5,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 1,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-01T00:00:00Z",
+        "league_id": 10308,
+        "league_season_id": 131812,
+        "private_session_id": 5083985,
+        "race_laps": 0,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 240,
+        "track": {
+          "config_name": "Oval",
+          "track_id": 191,
+          "track_name": "Daytona International Speedway"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      200,
+      198,
+      199
+    ],
+    "car_class_id": 4086,
+    "car_class_ids": [
+      4086
+    ]
+  },
+  {
+    "league_id": 613,
+    "season_id": 131858,
+    "points_system_id": 13023,
+    "season_name": "LM OFF SEASON 54 Trophy Series",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "FSB Racing Points Heats",
+    "points_system_desc": " Point for leading a lap, leading the most laps, and qualifying P1",
+    "sessions": [
+      5086576,
+      5086584,
+      5086589,
+      5086599
+    ],
+    "last_active": "2026-04-26T23:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "oval",
+    "car_ids": [
+      164
+    ],
+    "car_class_id": 4017,
+    "car_class_ids": [
+      4017
+    ]
+  },
+  {
+    "league_id": 8971,
+    "season_id": 131944,
+    "points_system_id": 9702,
+    "season_name": "Season 14",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "PCRL",
+    "points_system_desc": "1st through 40th earn points.",
+    "sessions": [
+      5092401
+    ],
+    "last_active": "2026-04-06T23:57:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      200,
+      198,
+      199
+    ],
+    "car_class_id": 4086,
+    "car_class_ids": [
+      4086
+    ]
+  },
+  {
+    "league_id": 3457,
+    "season_id": 131520,
+    "points_system_id": 6817,
+    "season_name": "For\u00e5rs casual 2026",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Club Racing heats",
+    "points_system_desc": "1st through 20th earn points. ",
+    "sessions": [
+      5070757,
+      5070760,
+      5070765,
+      5070646,
+      5070648,
+      5070770,
+      5071566,
+      5071570,
+      5071575,
+      5074252,
+      5074255,
+      5074259
+    ],
+    "last_active": "2026-05-20T19:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      67
+    ],
+    "car_class_id": 74,
+    "car_class_ids": [
+      74
+    ]
+  },
+  {
+    "league_id": 3457,
+    "season_id": 131525,
+    "points_system_id": 8,
+    "season_name": "Porsche cup casual tr\u00e6ning",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "Club Racing",
+    "points_system_desc": "1st through 20th earn points. ",
+    "sessions": [
+      5070705,
+      5070708,
+      5070712,
+      5070629,
+      5070631,
+      5070634,
+      5070788,
+      5070794,
+      5070797,
+      5070807,
+      5070812,
+      5070814,
+      5070820,
+      5070827,
+      5070828,
+      5070835,
+      5070838,
+      5070841
+    ],
+    "last_active": "2026-06-10T19:00:00+00:00",
+    "schedule": [
+      {
+        "cars": [
+          {
+            "car_id": 208,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "launch_at": "2026-04-01T17:00:00Z",
+        "league_id": 3457,
+        "league_season_id": 131525,
+        "private_session_id": 5070705,
+        "race_laps": 0,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 60,
+        "track": {
+          "config_name": "Grand Prix",
+          "track_id": 390,
+          "track_name": "Hockenheimring Baden-W\u00fcrttemberg"
+        },
+        "drivers": [],
+        "race_summary": null
+      },
+      {
+        "cars": [
+          {
+            "car_id": 208,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 0,
+          "consolation_first_session_laps": 0,
+          "consolation_first_session_length_minutes": 0,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 0,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": false,
+          "created": "2023-07-30T11:20:31Z",
+          "cust_id": 562107,
+          "description": "8 min kval, 2x12 min heat, reverse grid top 10 feature",
+          "heat_caution_type": 0,
+          "heat_info_id": 133701,
+          "heat_info_name": "Casual Mazda MX-5",
+          "heat_laps": 99,
+          "heat_length_minutes": 12,
+          "heat_max_field_size": 64,
+          "heat_num_from_each_to_main": 64,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 58,
+          "hidden": false,
+          "main_laps": 99,
+          "main_length_minutes": 12,
+          "main_max_field_size": 64,
+          "main_num_position_to_invert": 10,
+          "max_entrants": 62,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 2,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 17,
+          "qual_caution_type": 0,
+          "qual_laps": 4,
+          "qual_length_minutes": 8,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 1,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-01T18:00:00Z",
+        "league_id": 3457,
+        "league_season_id": 131525,
+        "private_session_id": 5070708,
+        "race_laps": 0,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "config_name": "Grand Prix",
+          "track_id": 390,
+          "track_name": "Hockenheimring Baden-W\u00fcrttemberg"
+        },
+        "drivers": [],
+        "race_summary": null
+      },
+      {
+        "cars": [
+          {
+            "car_id": 208,
+            "car_class_id": 0
+          }
+        ],
+        "driver_changes": false,
+        "entry_count": 0,
+        "has_results": false,
+        "heat_ses_info": {
+          "consolation_delta_max_field_size": 0,
+          "consolation_delta_session_laps": 0,
+          "consolation_delta_session_length_minutes": 0,
+          "consolation_first_max_field_size": 0,
+          "consolation_first_session_laps": 0,
+          "consolation_first_session_length_minutes": 0,
+          "consolation_num_position_to_invert": 0,
+          "consolation_num_to_consolation": 0,
+          "consolation_num_to_main": 0,
+          "consolation_run_always": false,
+          "consolation_scores_champ_points": false,
+          "created": "2023-07-30T11:20:31Z",
+          "cust_id": 562107,
+          "description": "8 min kval, 2x12 min heat, reverse grid top 10 feature",
+          "heat_caution_type": 0,
+          "heat_info_id": 133701,
+          "heat_info_name": "Casual Mazda MX-5",
+          "heat_laps": 99,
+          "heat_length_minutes": 12,
+          "heat_max_field_size": 64,
+          "heat_num_from_each_to_main": 64,
+          "heat_num_position_to_invert": 0,
+          "heat_scores_champ_points": true,
+          "heat_session_minutes_estimate": 58,
+          "hidden": false,
+          "main_laps": 99,
+          "main_length_minutes": 12,
+          "main_max_field_size": 64,
+          "main_num_position_to_invert": 10,
+          "max_entrants": 62,
+          "open_practice": true,
+          "pre_main_practice_length_minutes": 2,
+          "pre_qual_num_to_main": 0,
+          "pre_qual_practice_length_minutes": 17,
+          "qual_caution_type": 0,
+          "qual_laps": 4,
+          "qual_length_minutes": 8,
+          "qual_num_to_main": 0,
+          "qual_open_delay_seconds": 0,
+          "qual_scores_champ_points": false,
+          "qual_scoring": 0,
+          "qual_style": 1,
+          "race_style": 1
+        },
+        "launch_at": "2026-04-01T19:00:00Z",
+        "league_id": 3457,
+        "league_season_id": 131525,
+        "private_session_id": 5070712,
+        "race_laps": 0,
+        "race_length": 20,
+        "status": 1,
+        "team_entry_count": 0,
+        "time_limit": 120,
+        "track": {
+          "config_name": "Grand Prix",
+          "track_id": 390,
+          "track_name": "Hockenheimring Baden-W\u00fcrttemberg"
+        },
+        "drivers": [],
+        "race_summary": null
+      }
+    ],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "sportscar",
+    "car_ids": [
+      208
+    ],
+    "car_class_id": 4093,
+    "car_class_ids": [
+      4093
+    ]
+  },
+  {
+    "league_id": 9378,
+    "season_id": 131862,
+    "points_system_id": 19139,
+    "season_name": "Short Track Showdown",
+    "active": true,
+    "hidden": false,
+    "num_drops": 1,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "FRRSRS Short Track",
+    "points_system_desc": " ",
+    "sessions": [
+      5086868
+    ],
+    "last_active": "2026-04-06T00:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "oval",
+    "car_ids": [
+      5
+    ],
+    "car_class_id": 5,
+    "car_class_ids": [
+      5
+    ]
+  },
+  {
+    "league_id": 12976,
+    "season_id": 131852,
+    "points_system_id": 19129,
+    "season_name": "Nokhu's IMSA/MX-5 Challenge",
+    "active": true,
+    "hidden": false,
+    "num_drops": 0,
+    "no_drops_on_or_after_race_num": -1,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "IMSA = bonus points",
+    "points_system_desc": " ",
+    "sessions": [
+      5086092,
+      5086122,
+      5086233,
+      5086204,
+      5086234,
+      5086209,
+      5086238,
+      5086219,
+      5086249,
+      5086226
+    ],
+    "last_active": "2026-06-22T00:30:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": null,
+    "car_ids": [
+      194,
+      67,
+      132,
+      133,
+      169,
+      173,
+      206,
+      176,
+      188,
+      184,
+      185,
+      156
+    ],
+    "car_class_id": 0,
+    "car_class_ids": [
+      0
+    ]
+  },
+  {
+    "league_id": 12976,
+    "season_id": 131825,
+    "points_system_id": 19124,
+    "season_name": "O'Riley Series",
+    "active": true,
+    "hidden": false,
+    "num_drops": 15,
+    "no_drops_on_or_after_race_num": 16,
+    "points_cars": [],
+    "driver_points_car_classes": [],
+    "team_points_car_classes": [],
+    "points_system_name": "New O'Riley Points",
+    "points_system_desc": " ",
+    "sessions": [
+      5085264
+    ],
+    "last_active": "2026-04-12T01:00:00+00:00",
+    "schedule": [],
+    "true_roster_count": 0,
+    "driver_ids": [],
+    "field_strength": null,
+    "car_type": "nascar",
+    "car_ids": [
+      114,
+      115,
+      116
+    ],
+    "car_class_id": 1455,
+    "car_class_ids": [
+      1455
+    ]
+  }
+]
