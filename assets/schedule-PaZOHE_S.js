@@ -1,0 +1,1 @@
+import{d as o,r as p,o as s,c as t,w as _,a as e,S as c,h as n,_ as r,b as d}from"./app_root-BEz1kR1k.js";const m=o({__name:"ScheduleApp",setup(l){return(i,u)=>{const a=p("v-app");return s(),t(a,null,{default:_(()=>[e(c),e(n)]),_:1})}}}),f=r(m,[["__scopeId","data-v-b895efae"]]);d(f);

@@ -1,1 +1,0 @@
-import{d as o,r as t,o as p,c as s,w as r,a as n,S as c,e as _,_ as d,b as l}from"./app_root-q2pCIogW.js";const m=o({__name:"SearchApp",setup(u){return(i,e)=>{const a=t("v-app");return p(),s(a,null,{default:r(()=>[n(c),e[0]||(e[0]=_("h1",null,"Search",-1))]),_:1})}}}),f=d(m,[["__scopeId","data-v-7dd90fe8"]]);l(f);

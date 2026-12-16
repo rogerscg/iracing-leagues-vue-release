@@ -1,0 +1,1 @@
+import{d as o,r as t,o as p,c as s,w as c,a as e,S as _,e as n,_ as r,b as d}from"./app_root-BEz1kR1k.js";const m=o({__name:"DirectoryApp",setup(f){return(l,u)=>{const a=t("v-app");return p(),s(a,null,{default:c(()=>[e(_),e(n)]),_:1})}}}),i=r(m,[["__scopeId","data-v-0d3caa64"]]);d(i);
