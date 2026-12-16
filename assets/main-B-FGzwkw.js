@@ -1,0 +1,1 @@
+import{d as o,r as t,o as p,c as s,w as c,a as e,S as n,u as r,R as _,_ as u,b as d}from"./app_root-q2pCIogW.js";const m=o({__name:"App",setup(i){return(l,v)=>{const a=t("v-app");return p(),s(a,null,{default:c(()=>[e(n),e(r(_))]),_:1})}}}),f=u(m,[["__scopeId","data-v-ab0970c6"]]);d(f);
