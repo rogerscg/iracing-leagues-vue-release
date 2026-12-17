@@ -1,1 +1,0 @@
-import{d as o,r as s,o as p,c as t,w as n,a as e,S as _,i as c,_ as r,b as m}from"./app_root-BEz1kR1k.js";const d=o({__name:"UpcomingSeasonsApp",setup(f){return(l,u)=>{const a=s("v-app");return p(),t(a,null,{default:n(()=>[e(_),e(c)]),_:1})}}}),i=r(d,[["__scopeId","data-v-2b4de6f0"]]);m(i);

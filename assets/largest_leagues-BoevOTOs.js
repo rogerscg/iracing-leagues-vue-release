@@ -1,1 +1,0 @@
-import{d as s,r as o,o as t,c as p,w as _,a as e,S as c,f as n,_ as r,b as m}from"./app_root-BEz1kR1k.js";const d=s({__name:"LargestLeaguesApp",setup(i){return(l,u)=>{const a=o("v-app");return t(),p(a,null,{default:_(()=>[e(c),e(n)]),_:1})}}}),f=r(d,[["__scopeId","data-v-9244b1a3"]]);m(f);

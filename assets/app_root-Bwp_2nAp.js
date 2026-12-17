@@ -1,0 +1,1 @@
+import{D as a,E as o,G as r,H as c,I as i,J as p}from"./index-B_4zADSG.js";function d(s){const e=a(s),t=o({components:p,directives:i,theme:{defaultTheme:"light",themes:{light:{colors:{primary:"#2d358e",secondary:"#ec232c"}}}},icons:{defaultSet:"mdi",aliases:c,sets:{mdi:r}},display:{thresholds:{xs:0,sm:340,md:540,lg:800,xl:1280}}});return e.use(t),e.mount("#app"),e}export{d as c};
